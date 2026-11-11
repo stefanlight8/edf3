@@ -1,0 +1,6 @@
+[package]
+name = "elite"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
